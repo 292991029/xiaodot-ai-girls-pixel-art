@@ -1,0 +1,280 @@
+{
+  "version": 1,
+  "adaptedBy": "292991029 / 小dot",
+  "process": "AI 辅助重绘，透明 PNG 和多尺寸导出",
+  "archive": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/catalog.json",
+  "licenseNotes": "LICENSE.md",
+  "anchors": "anchors.json",
+  "images": [
+    {
+      "name": "ChatGPT",
+      "authors": [
+        "ZipZipPipe"
+      ],
+      "source": "https://www.bilibili.com/video/BV1tE9XBbErS/",
+      "reference": "视频 23 秒",
+      "archiveIds": [
+        "zipzippipe-BV1tE9XBbErS-23s"
+      ],
+      "license": null,
+      "statement": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "changes": "像素风大头重绘，简化服饰和装饰，透明背景及缩小版。",
+      "art": {
+        "64": "art/64/ChatGPT.png",
+        "96": "art/96/ChatGPT.png",
+        "512": "art/512/ChatGPT.png"
+      }
+    },
+    {
+      "name": "Claude",
+      "authors": [
+        "ZipZipPipe"
+      ],
+      "source": "https://www.bilibili.com/video/BV1tE9XBbErS/",
+      "reference": "视频 17 秒",
+      "archiveIds": [
+        "zipzippipe-BV1tE9XBbErS-17s"
+      ],
+      "license": null,
+      "statement": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "changes": "像素风大头重绘，简化服饰和装饰，透明背景及缩小版。",
+      "art": {
+        "64": "art/64/Claude.png",
+        "96": "art/96/Claude.png",
+        "512": "art/512/Claude.png"
+      }
+    },
+    {
+      "name": "Gemini",
+      "authors": [
+        "ZipZipPipe"
+      ],
+      "source": "https://www.bilibili.com/video/BV1tE9XBbErS/",
+      "reference": "视频 11 秒",
+      "archiveIds": [
+        "zipzippipe-BV1tE9XBbErS-11s"
+      ],
+      "license": null,
+      "statement": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "changes": "像素风大头重绘，简化服饰和装饰，透明背景及缩小版。",
+      "art": {
+        "64": "art/64/Gemini.png",
+        "96": "art/96/Gemini.png",
+        "512": "art/512/Gemini.png"
+      }
+    },
+    {
+      "name": "DeepSeek",
+      "authors": [
+        "上善无形（鲸鱼娘原设）",
+        "ZipZipPipe（女仆二次设计）"
+      ],
+      "source": "https://www.bilibili.com/video/BV1tE9XBbErS/",
+      "reference": "视频 5 秒",
+      "archiveIds": [
+        "zipzippipe-BV1tE9XBbErS-05s"
+      ],
+      "license": "CC-BY-NC-SA-4.0",
+      "statement": "https://www.bilibili.com/video/BV1tE9XBbErS/",
+      "characterSource": "https://b23.tv/Kn7yvnF",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "changes": "像素风大头重绘，简化女仆装、头饰与鲸尾，透明背景及缩小版。",
+      "art": {
+        "64": "art/64/DeepSeek.png",
+        "96": "art/96/DeepSeek.png",
+        "512": "art/512/DeepSeek.png"
+      }
+    },
+    {
+      "name": "Grok",
+      "authors": [
+        "ZipZipPipe"
+      ],
+      "source": "https://www.bilibili.com/video/BV1tE9XBbErS/",
+      "reference": "视频 29 秒",
+      "archiveIds": [
+        "zipzippipe-BV1tE9XBbErS-29s"
+      ],
+      "license": null,
+      "statement": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "changes": "像素风大头重绘，简化服饰和装饰，透明背景及缩小版。",
+      "art": {
+        "64": "art/64/Grok.png",
+        "96": "art/96/Grok.png",
+        "512": "art/512/Grok.png"
+      }
+    },
+    {
+      "name": "Kimi",
+      "authors": [
+        "ZipZipPipe"
+      ],
+      "source": "https://www.bilibili.com/video/BV1tE9XBbErS/",
+      "reference": "视频 41 秒",
+      "archiveIds": [
+        "zipzippipe-BV1tE9XBbErS-41s"
+      ],
+      "license": null,
+      "statement": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "changes": "像素风大头重绘，简化服饰和装饰，透明背景及缩小版。",
+      "art": {
+        "64": "art/64/Kimi.png",
+        "96": "art/96/Kimi.png",
+        "512": "art/512/Kimi.png"
+      }
+    },
+    {
+      "name": "GLM",
+      "authors": [
+        "ZipZipPipe"
+      ],
+      "source": "https://www.bilibili.com/video/BV1tE9XBbErS/",
+      "reference": "视频 35 秒",
+      "archiveIds": [
+        "zipzippipe-BV1tE9XBbErS-35s"
+      ],
+      "license": null,
+      "statement": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "changes": "像素风大头重绘，简化服饰和装饰，透明背景及缩小版。",
+      "art": {
+        "64": "art/64/GLM.png",
+        "96": "art/96/GLM.png",
+        "512": "art/512/GLM.png"
+      }
+    },
+    {
+      "name": "Qwen",
+      "authors": [
+        "ZipZipPipe"
+      ],
+      "source": "https://www.bilibili.com/video/BV1tE9XBbErS/",
+      "reference": "视频 53 秒",
+      "archiveIds": [
+        "zipzippipe-BV1tE9XBbErS-53s"
+      ],
+      "license": null,
+      "statement": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "changes": "像素风大头重绘，简化服饰和装饰，透明背景及缩小版。",
+      "art": {
+        "64": "art/64/Qwen.png",
+        "96": "art/96/Qwen.png",
+        "512": "art/512/Qwen.png"
+      }
+    },
+    {
+      "name": "Seedance",
+      "authors": [
+        "ZipZipPipe"
+      ],
+      "source": "https://www.pixiv.net/artworks/148186519",
+      "reference": "图集第 11 页",
+      "archiveIds": [
+        "zipzippipe-pixiv-148186519-p10"
+      ],
+      "license": null,
+      "statement": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "changes": "像素风大头重绘，简化服饰和装饰，透明背景及缩小版。",
+      "art": {
+        "64": "art/64/Seedance.png",
+        "96": "art/96/Seedance.png",
+        "512": "art/512/Seedance.png"
+      }
+    },
+    {
+      "name": "Mistral",
+      "authors": [
+        "ZipZipPipe"
+      ],
+      "source": "https://www.pixiv.net/artworks/148186519",
+      "reference": "图集第 10 页",
+      "archiveIds": [
+        "zipzippipe-pixiv-148186519-p09"
+      ],
+      "license": null,
+      "statement": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "changes": "像素风大头重绘，简化服饰和装饰，透明背景及缩小版。",
+      "art": {
+        "64": "art/64/Mistral.png",
+        "96": "art/96/Mistral.png",
+        "512": "art/512/Mistral.png"
+      }
+    },
+    {
+      "name": "Llama",
+      "authors": [
+        "ZipZipPipe"
+      ],
+      "source": "https://www.pixiv.net/artworks/148186519",
+      "reference": "图集第 14、15 页",
+      "archiveIds": [
+        "zipzippipe-pixiv-148186519-p13",
+        "zipzippipe-pixiv-148186519-p14-variant"
+      ],
+      "license": null,
+      "statement": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "changes": "像素风大头重绘，简化服饰和装饰，透明背景及缩小版。",
+      "art": {
+        "64": "art/64/Llama.png",
+        "96": "art/96/Llama.png",
+        "512": "art/512/Llama.png"
+      }
+    },
+    {
+      "name": "MiniMax",
+      "authors": [
+        "ZipZipPipe"
+      ],
+      "source": "https://www.pixiv.net/artworks/148186519",
+      "reference": "图集第 16 页",
+      "archiveIds": [
+        "zipzippipe-pixiv-148186519-p15"
+      ],
+      "license": null,
+      "statement": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "changes": "像素风大头重绘，简化服饰和装饰，透明背景及缩小版。",
+      "art": {
+        "64": "art/64/MiniMax.png",
+        "96": "art/96/MiniMax.png",
+        "512": "art/512/MiniMax.png"
+      }
+    },
+    {
+      "name": "Hunyuan",
+      "authors": [
+        "ZipZipPipe"
+      ],
+      "source": "https://www.pixiv.net/artworks/150718881",
+      "reference": "图集第 4 页",
+      "archiveIds": [
+        "zipzippipe-pixiv-150718881-p03"
+      ],
+      "license": null,
+      "statement": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "changes": "像素风大头重绘，简化服饰和装饰，透明背景及缩小版。",
+      "art": {
+        "64": "art/64/Hunyuan.png",
+        "96": "art/96/Hunyuan.png",
+        "512": "art/512/Hunyuan.png"
+      }
+    },
+    {
+      "name": "Gemini-wink",
+      "authors": [
+        "ZipZipPipe"
+      ],
+      "source": "https://www.bilibili.com/video/BV1tE9XBbErS/",
+      "reference": "视频 11 秒",
+      "archiveIds": [
+        "zipzippipe-BV1tE9XBbErS-11s"
+      ],
+      "license": null,
+      "statement": "https://www.bilibili.com/video/BV1bARXBYEZz/",
+      "changes": "重绘为像素风大头造型，改为单眼眨眼表情，透明背景及缩小版。",
+      "art": {
+        "64": "art/64/Gemini-wink.png",
+        "96": "art/96/Gemini-wink.png",
+        "512": "art/512/Gemini-wink.png"
+      }
+    }
+  ]
+}
