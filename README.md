@@ -1,3 +1,15 @@
+# ChatGPT · 粗颗粒版
+
+[![ChatGPT 粗颗粒版](art/coarse/512/ChatGPT.png)](art/coarse/512/ChatGPT.png)
+
+点击图片打开 512 × 512 透明 PNG。脚底对齐点为 (256, 480)。
+
+角色设计 [ZipZipPipe](https://www.bilibili.com/video/BV1tE9XBbErS/)，见原作视频 23 秒。 小dot 在原版大头图基础上用 AI 辅助重绘，加大像素色块，简化发丝和衣饰。请保留[署名与使用说明](LICENSE.md)，仅供非商业使用。
+
+**切换角色**　**ChatGPT** · [Claude](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/claude) · [Gemini](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/gemini) · [DeepSeek](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/deepseek) · [Grok](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/grok) · [Kimi](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/kimi) · [GLM](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/glm) · [Qwen](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/qwen) · [Seedance](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/seedance) · [Mistral](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/mistral) · [Llama](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/llama) · [MiniMax](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/minimax) · [Hunyuan](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/hunyuan)
+
+---
+
 # 小dot · 像素 AI 娘
 
 13 位 AI 娘的静态透明 PNG，另有一张 Gemini 眨眼表情。按 [ZipZipPipe](https://www.pixiv.net/users/18604994) 的拟人设计做了 AI 辅助重绘，供非商业桌面装饰、头像和个人同人创作参考。
