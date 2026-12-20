@@ -121,6 +121,14 @@
         "64": "art/64/Kimi.png",
         "96": "art/96/Kimi.png",
         "512": "art/512/Kimi.png"
+      },
+      "coarse": {
+        "art": "art/coarse/512/Kimi.png",
+        "anchor": [
+          256,
+          480
+        ],
+        "changes": "基于原版 512 图进行 AI 辅助重绘，放大色块，简化发丝和服饰，保留透明背景。"
       }
     },
     {
