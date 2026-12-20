@@ -1,3 +1,15 @@
+# DeepSeek · 粗颗粒版
+
+[![DeepSeek 粗颗粒版](art/coarse/512/DeepSeek.png)](art/coarse/512/DeepSeek.png)
+
+点击图片打开 512 × 512 透明 PNG。脚底对齐点为 (256, 480)。
+
+鲸鱼娘原设 [上善无形](https://b23.tv/Kn7yvnF)，女仆造型 [ZipZipPipe](https://www.bilibili.com/video/BV1tE9XBbErS/)。本次改编沿用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。 小dot 在原版大头图基础上用 AI 辅助重绘，加大像素色块，简化发丝和衣饰。请保留[署名与使用说明](LICENSE.md)，仅供非商业使用。
+
+**切换角色**　[ChatGPT](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/chatgpt) · [Claude](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/claude) · [Gemini](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/gemini) · **DeepSeek** · [Grok](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/grok) · [Kimi](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/kimi) · [GLM](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/glm) · [Qwen](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/qwen) · [Seedance](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/seedance) · [Mistral](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/mistral) · [Llama](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/llama) · [MiniMax](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/minimax) · [Hunyuan](https://github.com/292991029/xiaodot-ai-girls-pixel-art/tree/character/hunyuan)
+
+---
+
 # 小dot · 像素 AI 娘
 
 13 位 AI 娘的静态透明 PNG，另有一张 Gemini 眨眼表情。按 [ZipZipPipe](https://www.pixiv.net/users/18604994) 的拟人设计做了 AI 辅助重绘，供非商业桌面装饰、头像和个人同人创作参考。

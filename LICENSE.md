@@ -1,3 +1,7 @@
+# DeepSeek 粗颗粒版的署名与使用范围
+
+`art/coarse/512/DeepSeek.png`。鲸鱼娘原设 [上善无形](https://b23.tv/Kn7yvnF)，女仆造型 [ZipZipPipe](https://www.bilibili.com/video/BV1tE9XBbErS/)。本次改编沿用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。 小dot / 292991029 基于既有大头图进行 AI 辅助重绘，放大色块并简化头发与服装细节。以下对应角色的署名与使用范围同样适用于本分支新增图。
+
 # 作品来源、署名与使用范围
 
 [292991029](https://github.com/292991029) 为小dot项目整理并发布本次非商业同人改编。人物使用图像生成工具重新绘制，调整头身比例、发型轮廓与服装细节，输出透明背景和两档缩小图，Gemini 另绘眨眼表情。本仓库只分发上述静态改编成果和索引。
