@@ -159,6 +159,14 @@
         "64": "art/64/Qwen.png",
         "96": "art/96/Qwen.png",
         "512": "art/512/Qwen.png"
+      },
+      "coarse": {
+        "art": "art/coarse/512/Qwen.png",
+        "anchor": [
+          256,
+          480
+        ],
+        "changes": "基于原版 512 图进行 AI 辅助重绘，放大色块，简化发丝和服饰，保留透明背景。"
       }
     },
     {
